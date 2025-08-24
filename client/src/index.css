@@ -1,0 +1,20 @@
+
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+@import "tailwindcss";
+@theme {
+    --color-primary: #2563EB;
+    --color-secondary: #FBBF24;   
+}
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+.font-playFair{
+  font-family: Playfair !important;
+}
+
+
+
